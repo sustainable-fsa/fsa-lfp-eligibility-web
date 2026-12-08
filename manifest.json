@@ -1400,6 +1400,11 @@
     "mtime": "2026-11-28 02:29:46"
   },
   {
+    "path": "data-raw/2026/LFPEligibleCounties20261203.xlsx",
+    "size": 1280315,
+    "mtime": "2026-12-08 02:31:03"
+  },
+  {
     "path": "data-raw/2026/Long Season Small Grains for 2026 LFP 07-09-26.pdf",
     "size": 3876375,
     "mtime": "2026-07-09 20:12:51"
@@ -2338,5 +2343,15 @@
     "path": "data-raw/log/2026-12-04/maps-page.html",
     "size": 164111,
     "mtime": "2026-12-04 02:33:35"
+  },
+  {
+    "path": "data-raw/log/2026-12-08/links.json",
+    "size": 58492,
+    "mtime": "2026-12-08 02:31:06"
+  },
+  {
+    "path": "data-raw/log/2026-12-08/maps-page.html",
+    "size": 164107,
+    "mtime": "2026-12-08 02:31:06"
   }
 ]
