@@ -6,8 +6,8 @@ FSA administers some Census counties as several offices and determines
 eligibility for each separately, so a Census county may carry several records.
 
 Records published: 60948
-Snapshot records (every archived weekly version): 230803
-Events published: 140823
+Snapshot records (every archived weekly version): 241004
+Events published: 140850
 FSA counties: 2912
 Census counties: 2905
 Program years: 2008-2026
@@ -61,7 +61,7 @@ Source vintages by program year:
   2023,1,2024-01-04,5537
   2024,1,2025-01-02,3168
   2025,1,2025-12-29,2821
-  2026,19,2026-12-03,10195
+  2026,20,2026-12-10,10195
 
 FSA revisions within a program year:
   Records seen in more than one weekly workbook, and how many had a value
@@ -82,7 +82,7 @@ FSA revisions within a program year:
   2023,1,0,0
   2024,3,0,0
   2025,3,0,0
-  2026,10195,1167,1804
+  2026,10195,1167,1812
 
 Determination values carried forward from an earlier vintage: 4
   FSA's weekly workbook alternates between the full extract and a short list:

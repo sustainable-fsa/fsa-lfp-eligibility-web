@@ -11771,9 +11771,10 @@
 "28007","28007",2026,"Annual Crabgrass","D3b","2026-05-18",4,5,4
 "28007","28007",2026,"Annual Crabgrass","D4a","2026-11-17",4,5,4
 "28007","28007",2026,"Annual Ryegrass","D3a","2026-04-21",3,5,3
-"28007","28007",2026,"Full Season Improved Mixed Pasture","D3a","2026-04-21",3,5,4
-"28007","28007",2026,"Full Season Improved Mixed Pasture","D3b","2026-05-18",4,5,4
-"28007","28007",2026,"Full Season Improved Mixed Pasture","D4a","2026-11-17",4,5,4
+"28007","28007",2026,"Full Season Improved Mixed Pasture","D3a","2026-04-21",3,5,5
+"28007","28007",2026,"Full Season Improved Mixed Pasture","D3b","2026-05-18",4,5,5
+"28007","28007",2026,"Full Season Improved Mixed Pasture","D4a","2026-11-17",4,5,5
+"28007","28007",2026,"Full Season Improved Mixed Pasture","D4b","2026-12-14",5,5,5
 "28007","28007",2026,"Full Season Improved Pasture","D3a","2026-04-21",3,5,4
 "28007","28007",2026,"Full Season Improved Pasture","D3b","2026-05-18",4,5,4
 "28007","28007",2026,"Full Season Improved Pasture","D4a","2026-11-17",4,5,4
@@ -12174,11 +12175,12 @@
 "28049","28049",2026,"Annual Ryegrass","D2a_2026","2026-03-23",1,5,3
 "28049","28049",2026,"Annual Ryegrass","D2b_2026","2026-04-20",2,5,3
 "28049","28049",2026,"Annual Ryegrass","D3a","2026-04-21",3,5,3
-"28049","28049",2026,"Full Season Improved Mixed Pasture","D2a_2026","2026-03-23",1,5,4
-"28049","28049",2026,"Full Season Improved Mixed Pasture","D2b_2026","2026-04-20",2,5,4
-"28049","28049",2026,"Full Season Improved Mixed Pasture","D3a","2026-04-21",3,5,4
-"28049","28049",2026,"Full Season Improved Mixed Pasture","D3b","2026-05-18",4,5,4
-"28049","28049",2026,"Full Season Improved Mixed Pasture","D4a","2026-11-17",4,5,4
+"28049","28049",2026,"Full Season Improved Mixed Pasture","D2a_2026","2026-03-23",1,5,5
+"28049","28049",2026,"Full Season Improved Mixed Pasture","D2b_2026","2026-04-20",2,5,5
+"28049","28049",2026,"Full Season Improved Mixed Pasture","D3a","2026-04-21",3,5,5
+"28049","28049",2026,"Full Season Improved Mixed Pasture","D3b","2026-05-18",4,5,5
+"28049","28049",2026,"Full Season Improved Mixed Pasture","D4a","2026-11-17",4,5,5
+"28049","28049",2026,"Full Season Improved Mixed Pasture","D4b","2026-12-14",5,5,5
 "28049","28049",2026,"Full Season Improved Pasture","D2a_2026","2026-03-28",1,5,4
 "28049","28049",2026,"Full Season Improved Pasture","D2b_2026","2026-04-20",2,5,4
 "28049","28049",2026,"Full Season Improved Pasture","D3a","2026-04-21",3,5,4
@@ -12386,9 +12388,10 @@
 "28079","28079",2026,"Annual Crabgrass","D3b","2026-11-16",4,5,4
 "28079","28079",2026,"Annual Crabgrass","D4a","2026-11-17",4,5,4
 "28079","28079",2026,"Annual Ryegrass","D3a","2026-04-21",3,5,3
-"28079","28079",2026,"Full Season Improved Mixed Pasture","D3a","2026-04-21",3,5,4
-"28079","28079",2026,"Full Season Improved Mixed Pasture","D3b","2026-11-16",4,5,4
-"28079","28079",2026,"Full Season Improved Mixed Pasture","D4a","2026-11-17",4,5,4
+"28079","28079",2026,"Full Season Improved Mixed Pasture","D3a","2026-04-21",3,5,5
+"28079","28079",2026,"Full Season Improved Mixed Pasture","D3b","2026-11-16",4,5,5
+"28079","28079",2026,"Full Season Improved Mixed Pasture","D4a","2026-11-17",4,5,5
+"28079","28079",2026,"Full Season Improved Mixed Pasture","D4b","2026-12-14",5,5,5
 "28079","28079",2026,"Full Season Improved Pasture","D3a","2026-04-21",3,5,4
 "28079","28079",2026,"Full Season Improved Pasture","D3b","2026-11-16",4,5,4
 "28079","28079",2026,"Full Season Improved Pasture","D4a","2026-11-17",4,5,4
@@ -12400,6 +12403,7 @@
 "28081","28081",2026,"Annual Crabgrass","D4a","2026-11-17",4,5,4
 "28081","28081",2026,"Full Season Improved Mixed Pasture","D3a","2026-10-27",3,5,4
 "28081","28081",2026,"Full Season Improved Mixed Pasture","D4a","2026-11-17",4,5,4
+"28081","28081",2026,"Full Season Improved Mixed Pasture","D3b","2026-12-14",4,5,4
 "28081","28081",2026,"Full Season Improved Pasture","D3a","2026-10-27",3,5,4
 "28081","28081",2026,"Full Season Improved Pasture","D4a","2026-11-17",4,5,4
 "28081","28081",2026,"Native Pasture","D3a","2026-10-27",3,5,4
@@ -12461,9 +12465,10 @@
 "28087","28087",2026,"Annual Crabgrass","D3b","2026-11-02",4,5,4
 "28087","28087",2026,"Annual Crabgrass","D4a","2026-11-17",4,5,4
 "28087","28087",2026,"Annual Ryegrass","D3a","2026-04-21",3,5,3
-"28087","28087",2026,"Full Season Improved Mixed Pasture","D3a","2026-04-21",3,5,4
-"28087","28087",2026,"Full Season Improved Mixed Pasture","D3b","2026-11-02",4,5,4
-"28087","28087",2026,"Full Season Improved Mixed Pasture","D4a","2026-11-17",4,5,4
+"28087","28087",2026,"Full Season Improved Mixed Pasture","D3a","2026-04-21",3,5,5
+"28087","28087",2026,"Full Season Improved Mixed Pasture","D3b","2026-11-02",4,5,5
+"28087","28087",2026,"Full Season Improved Mixed Pasture","D4a","2026-11-17",4,5,5
+"28087","28087",2026,"Full Season Improved Mixed Pasture","D4b","2026-12-14",5,5,5
 "28087","28087",2026,"Full Season Improved Pasture","D3a","2026-04-21",3,5,4
 "28087","28087",2026,"Full Season Improved Pasture","D3b","2026-11-02",4,5,4
 "28087","28087",2026,"Full Season Improved Pasture","D4a","2026-11-17",4,5,4
@@ -12475,9 +12480,10 @@
 "28089","28089",2026,"Annual Crabgrass","D3b","2026-11-09",4,5,4
 "28089","28089",2026,"Annual Crabgrass","D4a","2026-11-17",4,5,4
 "28089","28089",2026,"Annual Ryegrass","D3a","2026-04-21",3,5,3
-"28089","28089",2026,"Full Season Improved Mixed Pasture","D3a","2026-04-21",3,5,4
-"28089","28089",2026,"Full Season Improved Mixed Pasture","D3b","2026-11-09",4,5,4
-"28089","28089",2026,"Full Season Improved Mixed Pasture","D4a","2026-11-17",4,5,4
+"28089","28089",2026,"Full Season Improved Mixed Pasture","D3a","2026-04-21",3,5,5
+"28089","28089",2026,"Full Season Improved Mixed Pasture","D3b","2026-11-09",4,5,5
+"28089","28089",2026,"Full Season Improved Mixed Pasture","D4a","2026-11-17",4,5,5
+"28089","28089",2026,"Full Season Improved Mixed Pasture","D4b","2026-12-14",5,5,5
 "28089","28089",2026,"Full Season Improved Pasture","D3a","2026-04-21",3,5,4
 "28089","28089",2026,"Full Season Improved Pasture","D3b","2026-11-09",4,5,4
 "28089","28089",2026,"Full Season Improved Pasture","D4a","2026-11-17",4,5,4
@@ -12505,6 +12511,7 @@
 "28095","28095",2026,"Annual Crabgrass","D4a","2026-11-17",4,5,4
 "28095","28095",2026,"Full Season Improved Mixed Pasture","D3a","2026-10-27",3,5,4
 "28095","28095",2026,"Full Season Improved Mixed Pasture","D4a","2026-11-17",4,5,4
+"28095","28095",2026,"Full Season Improved Mixed Pasture","D3b","2026-12-14",4,5,4
 "28095","28095",2026,"Full Season Improved Pasture","D3a","2026-10-27",3,5,4
 "28095","28095",2026,"Full Season Improved Pasture","D4a","2026-11-17",4,5,4
 "28095","28095",2026,"Native Pasture","D3a","2026-10-27",3,5,4
@@ -12538,9 +12545,10 @@
 "28099","28099",2026,"Annual Crabgrass","D3b","2026-05-18",4,5,4
 "28099","28099",2026,"Annual Crabgrass","D4a","2026-11-17",4,5,4
 "28099","28099",2026,"Annual Ryegrass","D3a","2026-04-21",3,5,3
-"28099","28099",2026,"Full Season Improved Mixed Pasture","D3a","2026-04-21",3,5,4
-"28099","28099",2026,"Full Season Improved Mixed Pasture","D3b","2026-05-18",4,5,4
-"28099","28099",2026,"Full Season Improved Mixed Pasture","D4a","2026-11-17",4,5,4
+"28099","28099",2026,"Full Season Improved Mixed Pasture","D3a","2026-04-21",3,5,5
+"28099","28099",2026,"Full Season Improved Mixed Pasture","D3b","2026-05-18",4,5,5
+"28099","28099",2026,"Full Season Improved Mixed Pasture","D4a","2026-11-17",4,5,5
+"28099","28099",2026,"Full Season Improved Mixed Pasture","D4b","2026-12-14",5,5,5
 "28099","28099",2026,"Full Season Improved Pasture","D3a","2026-04-21",3,5,4
 "28099","28099",2026,"Full Season Improved Pasture","D3b","2026-05-18",4,5,4
 "28099","28099",2026,"Full Season Improved Pasture","D4a","2026-11-17",4,5,4
@@ -12561,9 +12569,10 @@
 "28103","28103",2026,"Annual Crabgrass","D3b","2026-05-18",4,5,4
 "28103","28103",2026,"Annual Crabgrass","D4a","2026-11-17",4,5,4
 "28103","28103",2026,"Annual Ryegrass","D3a","2026-04-21",3,5,3
-"28103","28103",2026,"Full Season Improved Mixed Pasture","D3a","2026-04-21",3,5,4
-"28103","28103",2026,"Full Season Improved Mixed Pasture","D3b","2026-05-18",4,5,4
-"28103","28103",2026,"Full Season Improved Mixed Pasture","D4a","2026-11-17",4,5,4
+"28103","28103",2026,"Full Season Improved Mixed Pasture","D3a","2026-04-21",3,5,5
+"28103","28103",2026,"Full Season Improved Mixed Pasture","D3b","2026-05-18",4,5,5
+"28103","28103",2026,"Full Season Improved Mixed Pasture","D4a","2026-11-17",4,5,5
+"28103","28103",2026,"Full Season Improved Mixed Pasture","D4b","2026-12-14",5,5,5
 "28103","28103",2026,"Full Season Improved Pasture","D3a","2026-04-21",3,5,4
 "28103","28103",2026,"Full Season Improved Pasture","D3b","2026-05-18",4,5,4
 "28103","28103",2026,"Full Season Improved Pasture","D4a","2026-11-17",4,5,4
@@ -12648,8 +12657,9 @@
 "28111","28111",2026,"Native Pasture","D3b","2026-05-18",4,5,4
 "28113","28113",2026,"Annual Crabgrass","D2a_2026","2026-11-16",1,5,3
 "28113","28113",2026,"Annual Crabgrass","D3a","2026-11-17",3,5,3
-"28113","28113",2026,"Full Season Improved Mixed Pasture","D2a_2026","2026-11-16",1,5,3
-"28113","28113",2026,"Full Season Improved Mixed Pasture","D3a","2026-11-17",3,5,3
+"28113","28113",2026,"Full Season Improved Mixed Pasture","D2a_2026","2026-11-16",1,5,4
+"28113","28113",2026,"Full Season Improved Mixed Pasture","D3a","2026-11-17",3,5,4
+"28113","28113",2026,"Full Season Improved Mixed Pasture","D3b","2026-12-14",4,5,4
 "28113","28113",2026,"Full Season Improved Pasture","D2a_2026","2026-11-16",1,5,3
 "28113","28113",2026,"Full Season Improved Pasture","D3a","2026-11-17",3,5,3
 "28113","28113",2026,"Native Pasture","D2a_2026","2026-11-16",1,5,3
@@ -12710,9 +12720,10 @@
 "28121","28121",2026,"Annual Crabgrass","D3b","2026-05-18",4,5,4
 "28121","28121",2026,"Annual Crabgrass","D4a","2026-11-17",4,5,4
 "28121","28121",2026,"Annual Ryegrass","D3a","2026-04-21",3,5,3
-"28121","28121",2026,"Full Season Improved Mixed Pasture","D3a","2026-04-21",3,5,4
-"28121","28121",2026,"Full Season Improved Mixed Pasture","D3b","2026-05-18",4,5,4
-"28121","28121",2026,"Full Season Improved Mixed Pasture","D4a","2026-11-17",4,5,4
+"28121","28121",2026,"Full Season Improved Mixed Pasture","D3a","2026-04-21",3,5,5
+"28121","28121",2026,"Full Season Improved Mixed Pasture","D3b","2026-05-18",4,5,5
+"28121","28121",2026,"Full Season Improved Mixed Pasture","D4a","2026-11-17",4,5,5
+"28121","28121",2026,"Full Season Improved Mixed Pasture","D4b","2026-12-14",5,5,5
 "28121","28121",2026,"Full Season Improved Pasture","D3a","2026-04-21",3,5,4
 "28121","28121",2026,"Full Season Improved Pasture","D3b","2026-05-18",4,5,4
 "28121","28121",2026,"Full Season Improved Pasture","D4a","2026-11-17",4,5,4
@@ -12724,9 +12735,10 @@
 "28123","28123",2026,"Annual Crabgrass","D2a_2026","2026-05-25",1,5,4
 "28123","28123",2026,"Annual Crabgrass","D4a","2026-11-17",4,5,4
 "28123","28123",2026,"Annual Ryegrass","D3a","2026-04-21",3,5,3
-"28123","28123",2026,"Full Season Improved Mixed Pasture","D3a","2026-04-21",3,5,4
-"28123","28123",2026,"Full Season Improved Mixed Pasture","D2a_2026","2026-05-25",1,5,4
-"28123","28123",2026,"Full Season Improved Mixed Pasture","D4a","2026-11-17",4,5,4
+"28123","28123",2026,"Full Season Improved Mixed Pasture","D3a","2026-04-21",3,5,5
+"28123","28123",2026,"Full Season Improved Mixed Pasture","D2a_2026","2026-05-25",1,5,5
+"28123","28123",2026,"Full Season Improved Mixed Pasture","D4a","2026-11-17",4,5,5
+"28123","28123",2026,"Full Season Improved Mixed Pasture","D4b","2026-12-14",5,5,5
 "28123","28123",2026,"Full Season Improved Pasture","D3a","2026-04-21",3,5,4
 "28123","28123",2026,"Full Season Improved Pasture","D2a_2026","2026-05-25",1,5,4
 "28123","28123",2026,"Full Season Improved Pasture","D4a","2026-11-17",4,5,4
@@ -12936,8 +12948,9 @@
 "28145","28145",2026,"Native Pasture","D3b","2026-11-23",4,5,4
 "28147","28147",2026,"Annual Crabgrass","D2a_2026","2026-11-16",1,5,3
 "28147","28147",2026,"Annual Crabgrass","D3a","2026-11-17",3,5,3
-"28147","28147",2026,"Full Season Improved Mixed Pasture","D2a_2026","2026-11-16",1,5,3
-"28147","28147",2026,"Full Season Improved Mixed Pasture","D3a","2026-11-17",3,5,3
+"28147","28147",2026,"Full Season Improved Mixed Pasture","D2a_2026","2026-11-16",1,5,4
+"28147","28147",2026,"Full Season Improved Mixed Pasture","D3a","2026-11-17",3,5,4
+"28147","28147",2026,"Full Season Improved Mixed Pasture","D3b","2026-12-14",4,5,4
 "28147","28147",2026,"Full Season Improved Pasture","D2a_2026","2026-11-16",1,5,3
 "28147","28147",2026,"Full Season Improved Pasture","D3a","2026-11-17",3,5,3
 "28147","28147",2026,"Native Pasture","D2a_2026","2026-11-16",1,5,3
@@ -13099,10 +13112,11 @@
 "28163","28163",2026,"Annual Crabgrass","D4a","2026-11-17",4,5,4
 "28163","28163",2026,"Annual Ryegrass","D3a","2026-04-21",3,5,3
 "28163","28163",2026,"Forage Sorghum","D3a","2026-06-01",3,3,3
-"28163","28163",2026,"Full Season Improved Mixed Pasture","D3a","2026-04-21",3,5,4
-"28163","28163",2026,"Full Season Improved Mixed Pasture","D3b","2026-06-08",4,5,4
-"28163","28163",2026,"Full Season Improved Mixed Pasture","D2a_2026","2026-10-19",1,5,4
-"28163","28163",2026,"Full Season Improved Mixed Pasture","D4a","2026-11-17",4,5,4
+"28163","28163",2026,"Full Season Improved Mixed Pasture","D3a","2026-04-21",3,5,5
+"28163","28163",2026,"Full Season Improved Mixed Pasture","D3b","2026-06-08",4,5,5
+"28163","28163",2026,"Full Season Improved Mixed Pasture","D2a_2026","2026-10-19",1,5,5
+"28163","28163",2026,"Full Season Improved Mixed Pasture","D4a","2026-11-17",4,5,5
+"28163","28163",2026,"Full Season Improved Mixed Pasture","D4b","2026-12-14",5,5,5
 "28163","28163",2026,"Full Season Improved Pasture","D3a","2026-04-21",3,5,4
 "28163","28163",2026,"Full Season Improved Pasture","D3b","2026-06-08",4,5,4
 "28163","28163",2026,"Full Season Improved Pasture","D2a_2026","2026-10-19",1,5,4
@@ -22251,12 +22265,14 @@
 "48077","48077",2026,"Full Season Improved Pasture","D3a","2026-03-31",3,5,4
 "48077","48077",2026,"Full Season Improved Pasture","D3b","2026-09-14",4,5,4
 "48077","48077",2026,"Full Season Improved Pasture","D4a","2026-09-22",4,5,4
+"48077","48077",2026,"Full Season Improved Pasture","D2b_2026","2026-12-07",2,5,4
 "48077","48077",2026,"Long Season Small Grains","D2a_2026","2026-03-30",1,5,3
 "48077","48077",2026,"Long Season Small Grains","D3a","2026-03-31",3,5,3
 "48077","48077",2026,"Native Pasture","D2a_2026","2026-03-30",1,5,4
 "48077","48077",2026,"Native Pasture","D3a","2026-03-31",3,5,4
 "48077","48077",2026,"Native Pasture","D3b","2026-09-14",4,5,4
 "48077","48077",2026,"Native Pasture","D4a","2026-09-22",4,5,4
+"48077","48077",2026,"Native Pasture","D2b_2026","2026-12-07",2,5,4
 "48077","48077",2026,"Short Season Spring Small Grains","D2a_2026","2026-03-30",1,5,3
 "48077","48077",2026,"Short Season Spring Small Grains","D3a","2026-03-31",3,5,3
 "48079","48079",2026,"Annual Ryegrass","D2a_2026","2026-04-27",1,5,3
@@ -22297,10 +22313,12 @@
 "48085","48085",2026,"Full Season Improved Pasture","D4a","2026-09-22",4,5,4
 "48085","48085",2026,"Full Season Improved Pasture","D3b","2026-10-19",4,5,4
 "48085","48085",2026,"Full Season Improved Pasture","D2a_2026","2026-11-16",1,5,4
+"48085","48085",2026,"Full Season Improved Pasture","D2b_2026","2026-12-07",2,5,4
 "48085","48085",2026,"Native Pasture","D3a","2026-09-08",3,5,4
 "48085","48085",2026,"Native Pasture","D4a","2026-09-22",4,5,4
 "48085","48085",2026,"Native Pasture","D3b","2026-10-19",4,5,4
 "48085","48085",2026,"Native Pasture","D2a_2026","2026-11-16",1,5,4
+"48085","48085",2026,"Native Pasture","D2b_2026","2026-12-07",2,5,4
 "48087","48087",2026,"Annual Ryegrass","D2a_2026","2026-04-20",1,5,3
 "48087","48087",2026,"Annual Ryegrass","D3a","2026-05-05",3,5,3
 "48087","48087",2026,"Forage Sorghum","D3a","2026-07-15",3,3,3
@@ -22308,11 +22326,13 @@
 "48087","48087",2026,"Full Season Improved Pasture","D2a_2026","2026-04-20",1,5,4
 "48087","48087",2026,"Full Season Improved Pasture","D3a","2026-05-05",3,5,4
 "48087","48087",2026,"Full Season Improved Pasture","D3b","2026-06-01",4,5,4
+"48087","48087",2026,"Full Season Improved Pasture","D2b_2026","2026-12-07",2,5,4
 "48087","48087",2026,"Long Season Small Grains","D2a_2026","2026-04-20",1,5,3
 "48087","48087",2026,"Long Season Small Grains","D3a","2026-05-05",3,5,3
 "48087","48087",2026,"Native Pasture","D2a_2026","2026-04-20",1,5,4
 "48087","48087",2026,"Native Pasture","D3a","2026-05-05",3,5,4
 "48087","48087",2026,"Native Pasture","D3b","2026-06-01",4,5,4
+"48087","48087",2026,"Native Pasture","D2b_2026","2026-12-07",2,5,4
 "48087","48087",2026,"Short Season Spring Small Grains","D2a_2026","2026-04-20",1,5,3
 "48087","48087",2026,"Short Season Spring Small Grains","D3a","2026-05-05",3,5,3
 "48089","48089",2026,"Annual Ryegrass","D3a","2026-01-01",3,5,4
@@ -22674,6 +22694,7 @@
 "48131","48131",2026,"Full Season Improved Pasture","D3b","2026-02-02",4,5,5
 "48131","48131",2026,"Full Season Improved Pasture","D4a","2026-02-24",4,5,5
 "48131","48131",2026,"Full Season Improved Pasture","D4b","2026-03-23",5,5,5
+"48131","48131",2026,"Full Season Improved Pasture","D2a_2026","2026-12-07",1,5,5
 "48131","48131",2026,"Long Season Small Grains","D3a","2025-11-18",3,5,5
 "48131","48131",2026,"Long Season Small Grains","D3b","2025-12-15",4,5,5
 "48131","48131",2026,"Long Season Small Grains","D4a","2026-02-24",4,5,5
@@ -22682,6 +22703,7 @@
 "48131","48131",2026,"Native Pasture","D3b","2026-02-02",4,5,5
 "48131","48131",2026,"Native Pasture","D4a","2026-02-24",4,5,5
 "48131","48131",2026,"Native Pasture","D4b","2026-03-23",5,5,5
+"48131","48131",2026,"Native Pasture","D2a_2026","2026-12-07",1,5,5
 "48131","48131",2026,"Short Season Fall/Winter Small Grains","D3a","2025-11-18",3,3,3
 "48131","48131",2026,"Short Season Fall/Winter Small Grains","D3b","2025-12-15",4,3,3
 "48131","48131",2026,"Short Season Small Grains","D3a","2025-11-18",3,3,3
@@ -24507,11 +24529,13 @@
 "48339","48339",2026,"Annual Ryegrass","D3b","2026-03-02",4,5,4
 "48339","48339",2026,"Full Season Improved Pasture","D3a","2026-02-03",3,5,4
 "48339","48339",2026,"Full Season Improved Pasture","D3b","2026-03-02",4,5,4
+"48339","48339",2026,"Full Season Improved Pasture","D2a_2026","2026-12-07",1,5,4
 "48339","48339",2026,"Long Season Small Grains","D2a_2026","2025-12-01",1,5,4
 "48339","48339",2026,"Long Season Small Grains","D3a","2026-02-03",3,5,4
 "48339","48339",2026,"Long Season Small Grains","D3b","2026-03-02",4,5,4
 "48339","48339",2026,"Native Pasture","D3a","2026-02-03",3,5,4
 "48339","48339",2026,"Native Pasture","D3b","2026-03-02",4,5,4
+"48339","48339",2026,"Native Pasture","D2a_2026","2026-12-07",1,5,4
 "48339","48339",2026,"Short Season Fall/Winter Small Grains","D3a","2026-02-03",3,3,3
 "48339","48339",2026,"Short Season Small Grains","D2a_2026","2025-12-01",1,4,3
 "48339","48339",2026,"Short Season Small Grains","D3a","2026-02-03",3,4,3
@@ -24896,6 +24920,7 @@
 "48379","48379",2026,"Full Season Improved Pasture","D2b_2026","2026-03-09",2,5,4
 "48379","48379",2026,"Full Season Improved Pasture","D3a","2026-03-31",3,5,4
 "48379","48379",2026,"Full Season Improved Pasture","D3b","2026-04-27",4,5,4
+"48379","48379",2026,"Full Season Improved Pasture","D4a","2026-12-08",4,5,4
 "48379","48379",2026,"Long Season Small Grains","D2a_2026","2026-02-09",1,5,4
 "48379","48379",2026,"Long Season Small Grains","D2b_2026","2026-03-09",2,5,4
 "48379","48379",2026,"Long Season Small Grains","D3a","2026-03-31",3,5,4
@@ -24904,6 +24929,7 @@
 "48379","48379",2026,"Native Pasture","D2b_2026","2026-03-09",2,5,4
 "48379","48379",2026,"Native Pasture","D3a","2026-03-31",3,5,4
 "48379","48379",2026,"Native Pasture","D3b","2026-04-27",4,5,4
+"48379","48379",2026,"Native Pasture","D4a","2026-12-08",4,5,4
 "48379","48379",2026,"Short Season Fall/Winter Small Grains","D2a_2026","2026-02-09",1,3,1
 "48379","48379",2026,"Short Season Small Grains","D2a_2026","2026-02-09",1,4,1
 "48379","48379",2026,"Short Season Spring Small Grains","D2a_2026","2026-02-09",1,5,4
@@ -26014,6 +26040,7 @@
 "49003","49003",2026,"Native Pasture","D3b","2026-05-11",4,5,5
 "49003","49003",2026,"Native Pasture","D4a","2026-06-16",4,5,5
 "49003","49003",2026,"Native Pasture","D4b","2026-07-13",5,5,5
+"49003","49003",2026,"Native Pasture","D2a_2026","2026-12-07",1,5,5
 "49005","49005",2026,"Full Season Improved Pasture","D2a_2026","2026-05-12",1,5,4
 "49005","49005",2026,"Full Season Improved Pasture","D3a","2026-05-26",3,5,4
 "49005","49005",2026,"Full Season Improved Pasture","D3b","2026-06-22",4,5,4
