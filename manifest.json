@@ -795,6 +795,11 @@
     "mtime": "2026-12-18 02:28:58"
   },
   {
+    "path": "data-raw/2026/Annual Crab Grass for 2026 LFP 12-28-26.pdf",
+    "size": 6717017,
+    "mtime": "2026-12-29 02:42:14"
+  },
+  {
     "path": "data-raw/2026/Annual Rye Grass for 2026 LFP 07-09-26.pdf",
     "size": 6851987,
     "mtime": "2026-07-09 20:12:40"
@@ -910,6 +915,11 @@
     "mtime": "2026-12-18 02:28:58"
   },
   {
+    "path": "data-raw/2026/Annual Rye Grass for 2026 LFP 12-28-26.pdf",
+    "size": 6719745,
+    "mtime": "2026-12-29 02:42:13"
+  },
+  {
     "path": "data-raw/2026/Cool Season Improved for 2026 LFP 07-09-26.pdf",
     "size": 6844720,
     "mtime": "2026-07-09 20:12:41"
@@ -1023,6 +1033,11 @@
     "path": "data-raw/2026/Cool Season Improved for 2026 LFP 12-17-26.pdf",
     "size": 6711842,
     "mtime": "2026-12-18 02:28:58"
+  },
+  {
+    "path": "data-raw/2026/Cool Season Improved for 2026 LFP 12-28-26.pdf",
+    "size": 6712344,
+    "mtime": "2026-12-29 02:42:13"
   },
   {
     "path": "data-raw/2026/Counties & Pasture Types Eligible for 2026 LFP 07-09-2026.xlsx",
@@ -1185,6 +1200,11 @@
     "mtime": "2026-12-18 02:28:58"
   },
   {
+    "path": "data-raw/2026/Forage Sorghum for 2026 LFP 12-28-26.pdf",
+    "size": 3764705,
+    "mtime": "2026-12-29 02:42:13"
+  },
+  {
     "path": "data-raw/2026/Full Season Improved Mixed for 2026 LFP 07-09-26.pdf",
     "size": 6846866,
     "mtime": "2026-07-09 20:12:45"
@@ -1298,6 +1318,11 @@
     "path": "data-raw/2026/Full Season Improved Mixed for 2026 LFP 12-17-26.pdf",
     "size": 6717614,
     "mtime": "2026-12-18 02:28:58"
+  },
+  {
+    "path": "data-raw/2026/Full Season Improved Mixed for 2026 LFP 12-28-26.pdf",
+    "size": 6720852,
+    "mtime": "2026-12-29 02:42:13"
   },
   {
     "path": "data-raw/2026/Full Season Improved for 2026 LFP 07-09-26.pdf",
@@ -1415,6 +1440,11 @@
     "mtime": "2026-12-18 02:28:58"
   },
   {
+    "path": "data-raw/2026/Full Season Improved for 2026 LFP 12-28-26.pdf",
+    "size": 6718874,
+    "mtime": "2026-12-29 02:42:14"
+  },
+  {
     "path": "data-raw/2026/LFPEligibleCounties20260806.xlsx",
     "size": 1045506,
     "mtime": "2026-08-08 03:01:34"
@@ -1468,6 +1498,16 @@
     "path": "data-raw/2026/LFPEligibleCounties20261210.xlsx",
     "size": 1318337,
     "mtime": "2026-12-11 02:36:30"
+  },
+  {
+    "path": "data-raw/2026/LFPEligibleCounties20261224.xlsx",
+    "size": 1284663,
+    "mtime": "2026-12-29 02:42:13"
+  },
+  {
+    "path": "data-raw/2026/LFPEligibleCounties20261224_0.xlsx",
+    "size": 1275318,
+    "mtime": "2026-12-31 02:29:45"
   },
   {
     "path": "data-raw/2026/Long Season Small Grains for 2026 LFP 07-09-26.pdf",
@@ -1585,6 +1625,11 @@
     "mtime": "2026-12-18 02:28:58"
   },
   {
+    "path": "data-raw/2026/Long Season Small Grains for 2026 LFP 12-28-26.pdf",
+    "size": 6719627,
+    "mtime": "2026-12-29 02:42:14"
+  },
+  {
     "path": "data-raw/2026/Native Pasture for 2026 LFP 07-09-26.pdf",
     "size": 6849113,
     "mtime": "2026-07-09 20:12:52"
@@ -1700,6 +1745,11 @@
     "mtime": "2026-12-18 02:28:58"
   },
   {
+    "path": "data-raw/2026/Native Pasture for 2026 LFP 12-28-26.pdf",
+    "size": 6720699,
+    "mtime": "2026-12-29 02:42:14"
+  },
+  {
     "path": "data-raw/2026/Short Season Fall Winter Small Grains for 2026  LFP 10-15-26.pdf",
     "size": 6732995,
     "mtime": "2026-10-20 02:39:38"
@@ -1808,6 +1858,11 @@
     "path": "data-raw/2026/Short Season Fall Winter Small Grains for 2026 LFP 12-17-26.pdf",
     "size": 6734223,
     "mtime": "2026-12-18 02:28:58"
+  },
+  {
+    "path": "data-raw/2026/Short Season Fall Winter Small Grains for 2026 LFP 12-28-26.pdf",
+    "size": 6735105,
+    "mtime": "2026-12-29 02:42:14"
   },
   {
     "path": "data-raw/2026/Short Season Fall Winter Small Grains for LFP 08-06-26.pdf",
@@ -1925,6 +1980,11 @@
     "mtime": "2026-12-18 02:28:58"
   },
   {
+    "path": "data-raw/2026/Short Season Small Grains for 2026 LFP 12-28-26.pdf",
+    "size": 6716560,
+    "mtime": "2026-12-29 02:42:14"
+  },
+  {
     "path": "data-raw/2026/Short Season Small Grains for LFP 08-06-26.pdf",
     "size": 6847762,
     "mtime": "2026-08-08 03:01:34"
@@ -2038,6 +2098,11 @@
     "path": "data-raw/2026/Short Season Spring Small Grains for 2026 LFP 12-17-26.pdf",
     "size": 6743742,
     "mtime": "2026-12-18 02:28:58"
+  },
+  {
+    "path": "data-raw/2026/Short Season Spring Small Grains for 2026 LFP 12-28-26.pdf",
+    "size": 6735584,
+    "mtime": "2026-12-29 02:42:14"
   },
   {
     "path": "data-raw/2026/Short Season Spring Small Grains for LFP 08-06-26.pdf",
@@ -2158,6 +2223,11 @@
     "path": "data-raw/2026/Warm Season Improved for 2026 LFP 12-17-26.pdf",
     "size": 6713733,
     "mtime": "2026-12-18 02:28:58"
+  },
+  {
+    "path": "data-raw/2026/Warm Season Improved for 2026 LFP 12-28-26.pdf",
+    "size": 6713305,
+    "mtime": "2026-12-29 02:42:14"
   },
   {
     "path": "data-raw/log/2026-07-09/links.json",
@@ -2498,5 +2568,25 @@
     "path": "data-raw/log/2026-12-18/maps-page.html",
     "size": 164084,
     "mtime": "2026-12-18 02:29:04"
+  },
+  {
+    "path": "data-raw/log/2026-12-29/links.json",
+    "size": 59464,
+    "mtime": "2026-12-29 02:42:17"
+  },
+  {
+    "path": "data-raw/log/2026-12-29/maps-page.html",
+    "size": 164398,
+    "mtime": "2026-12-29 02:42:17"
+  },
+  {
+    "path": "data-raw/log/2026-12-31/links.json",
+    "size": 58496,
+    "mtime": "2026-12-31 02:29:48"
+  },
+  {
+    "path": "data-raw/log/2026-12-31/maps-page.html",
+    "size": 164394,
+    "mtime": "2026-12-31 02:29:48"
   }
 ]
